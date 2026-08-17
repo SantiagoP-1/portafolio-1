@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="utf-8">
+  <script>document.documentElement.setAttribute('data-lang', localStorage.getItem('sp-lang') || 'es');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santiago Pérez — Desarrollador Web Frontend</title>
+  <meta name="description" content="Desarrollador web frontend. Diseño y desarrollo de landing pages, sitios corporativos y aplicaciones web con React, Next.js y TypeScript.">
+  <link rel="icon" type="image/png" href="assets/img/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
+</head>
+<body>
+
+  <div id="preloader">
+    <img src="assets/img/logo-mark.png" alt="Santiago Pérez">
+    <div class="bar"><div class="bar-fill"></div></div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav wrap">
+      <a href="#top" class="brand">
+        <img src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+        Santiago Pérez
+      </a>
+      <div class="nav-links">
+        <a class="navlink" href="#proyectos"><span data-l="es">Proyectos</span><span data-l="en">Work</span></a>
+        <a class="navlink" href="#stack"><span data-l="es">Stack</span><span data-l="en">Stack</span></a>
+        <a class="navlink" href="#sobre-mi"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a>
+        <a class="navlink" href="#servicios"><span data-l="es">Servicios</span><span data-l="en">Services</span></a>
+        <a class="navlink" href="#proceso"><span data-l="es">Proceso</span><span data-l="en">Process</span></a>
+      </div>
+      <button type="button" id="lang-toggle" class="lang-switch" aria-label="Cambiar idioma / Switch language">
+        <span data-l="es" class="lang-switch-group">
+          <span class="lang-switch-opt is-active">ES</span>
+          <span class="lang-switch-opt">EN</span>
+        </span>
+        <span data-l="en" class="lang-switch-group">
+          <span class="lang-switch-opt">ES</span>
+          <span class="lang-switch-opt is-active">EN</span>
+        </span>
+      </button>
+      <a class="btn btn-primary btn-contact" href="#contacto"><span data-l="es">Contactarme</span><span data-l="en">Get in touch</span></a>
+    </nav>
+  </header>
+
+  <section id="top" class="hero">
+    <div class="hero-grid wrap">
+      <div>
+        <h1 class="hero-title" data-reveal>
+          <span data-l="es">Desarrollador web <span class="accent">frontend</span>. Sitios que venden.</span>
+          <span data-l="en">Frontend <span class="accent">web developer</span>. Sites that sell.</span>
+        </h1>
+        <p class="hero-subtitle" data-reveal>
+          <span data-l="es">Diseño y desarrollo landing pages, sitios corporativos y aplicaciones web con React, Next.js y TypeScript. Interfaces rápidas, responsive y pensadas para convertir visitas en clientes.</span>
+          <span data-l="en">I design and build landing pages, corporate sites and web apps with React, Next.js and TypeScript. Fast, responsive interfaces built to turn visits into clients.</span>
+        </p>
+        <div class="hero-actions" data-reveal>
+          <a class="btn btn-primary" href="#proyectos"><span data-l="es">Ver proyectos</span><span data-l="en">View work</span></a>
+          <a class="btn btn-secondary" href="#contacto"><span data-l="es">Contactarme</span><span data-l="en">Get in touch</span></a>
+        </div>
+        <div class="hero-links" data-reveal>
+          <a href="https://github.com/SantiagoP-1" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/santiago-perez--/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://maps.app.goo.gl/kLnHFHMzY17TXgLf6" target="_blank" rel="noopener noreferrer" class="location"><i class="ph ph-map-pin" aria-hidden="true"></i>Balcarce, Buenos Aires · Argentina</a>
+        </div>
+      </div>
+      <div class="hero-photo-wrap" data-reveal>
+        <div class="hero-photo">
+          <div class="hero-photo-frame">
+            <img src="assets/img/santiago.jpg" alt="Santiago Pérez">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="section">
+    <div class="wrap">
+      <div class="section-kicker" data-reveal><span data-l="es">01 — Proyectos</span><span data-l="en">01 — Work</span></div>
+      <h2 class="section-title" data-reveal>
+        <span data-l="es">Proyectos destacados</span>
+        <span data-l="en">Selected work</span>
+      </h2>
+      <p class="section-lede" data-reveal><span data-l="es">De mis primeros proyectos a experiencias web profesionales.</span><span data-l="en">From my first projects to professional web experiences.</span></p>
+
+      <div class="project-grid" data-reveal>
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="assets/img/projects/colvending.png" alt="Landing page de Colvending" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-eyebrow-row">
+              <div class="project-eyebrow"><span data-l="es">Landing page</span><span data-l="en">Landing page</span></div>
+              <span class="tag tag-outline"><span data-l="es">Proyecto destacado</span><span data-l="en">Featured</span></span>
+            </div>
+            <h4 class="project-title">Colvending</h4>
+            <p class="project-desc"><span data-l="es">Landing para una empresa de máquinas expendedoras: presenta el negocio, los productos y las oportunidades de franquicia, con la consulta al asesor siempre a un clic.</span><span data-l="en">Landing page for a vending machine company: it presents the business, its products and its franchise opportunities, with the sales enquiry always one click away.</span></p>
+            <div class="project-tags">
+              <span class="tag tag-neutral">Next.js</span>
+              <span class="tag tag-neutral">React</span>
+              <span class="tag tag-neutral">TypeScript</span>
+              <span class="tag tag-neutral">Tailwind CSS</span>
+            </div>
+            <div class="project-links">
+              <a class="visit" href="https://colvending-v1.vercel.app" target="_blank" rel="noopener noreferrer"><span data-l="es">Ver sitio</span><span data-l="en">Visit site</span> ↗</a>
+              <a class="source" href="https://github.com/SantiagoP-1/Colvending-V1" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <img class="logo-mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="assets/img/projects/gimnasio-fox.png" alt="Landing page de Gimnasio Fox" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-eyebrow"><span data-l="es">Landing page</span><span data-l="en">Landing page</span></div>
+            <h4 class="project-title">Gimnasio Fox</h4>
+            <p class="project-desc"><span data-l="es">Landing para un gimnasio: servicios, propuesta y planes presentados en una experiencia web moderna que invita a acercarse.</span><span data-l="en">Landing page for a gym: services, offer and plans in a modern web experience that invites people in.</span></p>
+            <div class="project-links">
+              <a class="visit" href="https://gimnasiofox.vercel.app" target="_blank" rel="noopener noreferrer"><span data-l="es">Ver sitio</span><span data-l="en">Visit site</span> ↗</a>
+              <a class="source" href="https://github.com/SantiagoP-1/gimnasiofox" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <img class="logo-mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="assets/img/projects/brooklyn-cafe.png" alt="Landing page de Brooklyn Café" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-eyebrow"><span data-l="es">Landing page</span><span data-l="en">Landing page</span></div>
+            <h4 class="project-title">Brooklyn Café</h4>
+            <p class="project-desc"><span data-l="es">Landing para una cafetería, con foco en lo visual: la identidad del local traducida a una web que da ganas de entrar.</span><span data-l="en">Landing page for a coffee shop, visual-first: the venue's identity turned into a site that makes you want to walk in.</span></p>
+            <div class="project-links">
+              <a class="visit" href="https://brooklyncafeblc.vercel.app" target="_blank" rel="noopener noreferrer"><span data-l="es">Ver sitio</span><span data-l="en">Visit site</span> ↗</a>
+              <a class="source" href="https://github.com/SantiagoP-1/brooklyncafeblc" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <img class="logo-mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-thumb pos-top-left">
+            <img src="assets/img/projects/bowling-mitre.png" alt="Carta digital de Bowling Mitre" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-eyebrow"><span data-l="es">Carta digital · Sitio web</span><span data-l="en">Digital menu · Website</span></div>
+            <h4 class="project-title">Bowling Mitre</h4>
+            <p class="project-desc"><span data-l="es">Carta digital para un local gastronómico: el cliente consulta el menú completo desde su celular, sin apps ni PDF que no se leen.</span><span data-l="en">Digital menu for a restaurant venue: guests browse the full menu from their phone, with no app and no unreadable PDF.</span></p>
+            <div class="project-links">
+              <a class="visit" href="https://bowling-mitre-yqi4.vercel.app" target="_blank" rel="noopener noreferrer"><span data-l="es">Ver sitio</span><span data-l="en">Visit site</span> ↗</a>
+              <a class="source" href="https://github.com/SantiagoP-1/BowlingMitre" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <img class="logo-mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-thumb">
+            <img src="assets/img/projects/finca-balcarce.png" alt="Landing page de Finca Balcarce" loading="lazy">
+          </div>
+          <div class="project-body">
+            <div class="project-eyebrow-row">
+              <div class="project-eyebrow"><span data-l="es">Landing page</span><span data-l="en">Landing page</span></div>
+              <span class="tag tag-outline"><span data-l="es">Punto de partida</span><span data-l="en">Starting point</span></span>
+            </div>
+            <h4 class="project-title">Finca Balcarce</h4>
+            <p class="project-desc"><span data-l="es">Landing para una empresa del sector agropecuario, y la primera que desarrollé. Marca el inicio del camino que sigue hasta los proyectos de arriba.</span><span data-l="en">Landing page for an agribusiness, and the first one I built. It marks the start of the path that leads to the work above.</span></p>
+            <div class="project-links">
+              <a class="visit" href="https://finca-balcarce.vercel.app" target="_blank" rel="noopener noreferrer"><span data-l="es">Ver sitio</span><span data-l="en">Visit site</span> ↗</a>
+              <a class="source" href="https://github.com/SantiagoP-1/finca-balcarce" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <img class="logo-mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stack" class="section">
+    <div class="wrap">
+      <div class="section-kicker" data-reveal><span data-l="es">02 — Stack</span><span data-l="en">02 — Stack</span></div>
+      <h2 class="section-title" data-reveal>
+        <span data-l="es">Las herramientas con las que construyo</span>
+        <span data-l="en">The tools I build with</span>
+      </h2>
+      <div class="stack-grid" data-reveal>
+        <div class="stack-group">
+          <div class="stack-group-title">Frontend</div>
+          <div class="stack-items">
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/react" alt="" aria-hidden="true" loading="lazy"><span>React</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/nextdotjs/e9e9ed" alt="" aria-hidden="true" loading="lazy"><span>Next.js</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/typescript" alt="" aria-hidden="true" loading="lazy"><span>TypeScript</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/javascript" alt="" aria-hidden="true" loading="lazy"><span>JavaScript</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/html5" alt="" aria-hidden="true" loading="lazy"><span>HTML5</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/css" alt="" aria-hidden="true" loading="lazy"><span>CSS3</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/tailwindcss" alt="" aria-hidden="true" loading="lazy"><span>Tailwind</span></div>
+          </div>
+        </div>
+        <div class="stack-group">
+          <div class="stack-group-title">Backend</div>
+          <div class="stack-items">
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/nodedotjs" alt="" aria-hidden="true" loading="lazy"><span>Node.js</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/supabase" alt="" aria-hidden="true" loading="lazy"><span>Supabase</span></div>
+            <div class="stack-item"><i class="ph ph-brackets-curly" aria-hidden="true"></i><span>APIs</span></div>
+            <div class="stack-item"><i class="ph ph-database" aria-hidden="true"></i><span><span data-l="es">Bases de datos</span><span data-l="en">Databases</span></span></div>
+          </div>
+        </div>
+        <div class="stack-group">
+          <div class="stack-group-title"><span data-l="es">Herramientas</span><span data-l="en">Tools</span></div>
+          <div class="stack-items">
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/git" alt="" aria-hidden="true" loading="lazy"><span>Git</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/github/e9e9ed" alt="" aria-hidden="true" loading="lazy"><span>GitHub</span></div>
+            <div class="stack-item"><img src="https://cdn.simpleicons.org/vercel/e9e9ed" alt="" aria-hidden="true" loading="lazy"><span>Vercel</span></div>
+            <div class="stack-item"><i class="ph ph-sparkle" aria-hidden="true"></i><span><span data-l="es">IA aplicada</span><span data-l="en">Applied AI</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formacion" class="section">
+    <div class="wrap">
+      <div class="section-kicker" data-reveal><span data-l="es">03 — Formación</span><span data-l="en">03 — Education</span></div>
+      <h2 class="section-title" data-reveal>
+        <span data-l="es">Formación y certificación</span>
+        <span data-l="en">Training and certification</span>
+      </h2>
+      <div class="education-grid" data-reveal>
+        <article class="education-card">
+          <a class="education-thumb" href="assets/docs/certificado-coderhouse-fullstack.pdf" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/cert-coderhouse.png" alt="Certificado de la Carrera de Desarrollo Full Stack, Coderhouse" loading="lazy">
+          </a>
+          <div class="education-body">
+            <div class="education-org">Coderhouse</div>
+            <h3 class="education-title"><span data-l="es">Carrera de Desarrollo Full Stack</span><span data-l="en">Full Stack Development programme</span></h3>
+            <p class="education-desc">
+              <span data-l="es">Carrera completa y certificada: fundamentos de frontend, JavaScript, React, backend con Node.js, bases de datos y despliegue. Esa base full stack es la que me permite entender un proyecto de punta a punta, aunque hoy mi trabajo esté centrado en la interfaz.</span>
+              <span data-l="en">Full certified programme: frontend fundamentals, JavaScript, React, Node.js backend, databases and deployment. That full stack base is what lets me understand a project end to end, even though my work today centres on the interface.</span>
+            </p>
+            <div class="education-tags">
+              <span class="tag tag-neutral"><span data-l="es">106 horas</span><span data-l="en">106 hours</span></span>
+              <span class="tag tag-neutral"><span data-l="es">53 semanas</span><span data-l="en">53 weeks</span></span>
+              <span class="tag tag-neutral"><span data-l="es">Junio 2026</span><span data-l="en">June 2026</span></span>
+            </div>
+            <div class="education-links">
+              <a href="assets/docs/certificado-coderhouse-fullstack.pdf" target="_blank" rel="noopener noreferrer"><span data-l="es">Ver certificado</span><span data-l="en">View certificate</span> ↗</a>
+              <img class="logo-mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="section">
+    <div class="wrap about-grid">
+      <div>
+        <div class="section-kicker" data-reveal><span data-l="es">04 — Sobre mí</span><span data-l="en">04 — About</span></div>
+        <h2 class="section-title about-heading" data-reveal>
+          <span data-l="es">Full Stack de formación, frontend por decisión.</span>
+          <span data-l="en">Full Stack by training, frontend by choice.</span>
+        </h2>
+      </div>
+      <div class="about-copy">
+        <p data-reveal>
+          <span data-l="es">Tengo 22 años y soy Desarrollador Web Full Stack recibido en Coderhouse. Hoy trabajo sobre todo en el frontend: la capa donde el diseño se vuelve producto y donde un negocio se gana o pierde a un cliente en los primeros segundos.</span>
+          <span data-l="en">I'm 22 and a certified Full Stack Web Developer from Coderhouse. I work mostly on the frontend: the layer where design becomes product, and where a business wins or loses a client in the first few seconds.</span>
+        </p>
+        <p data-reveal>
+          <span data-l="es">Me interesa la parte difícil del oficio: que una interfaz sea clara, que cargue rápido, que funcione igual de bien en un celular que en un monitor, y que resuelva un problema concreto del negocio que la encarga.</span>
+          <span data-l="en">I care about the hard part of the craft: interfaces that are clear, load fast, work as well on a phone as on a monitor, and solve a concrete problem for the business behind them.</span>
+        </p>
+        <p data-reveal>
+          <span data-l="es">Uso inteligencia artificial como herramienta de trabajo diaria para acelerar el desarrollo y revisar mi propio código, sin delegarle las decisiones de diseño ni de arquitectura.</span>
+          <span data-l="en">I use AI as a daily working tool to speed up development and review my own code, without handing over design or architecture decisions.</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios" class="section">
+    <div class="wrap">
+      <div class="section-kicker" data-reveal><span data-l="es">05 — Servicios</span><span data-l="en">05 — Services</span></div>
+      <h2 class="section-title section-title--flush" data-reveal>
+        <span data-l="es">Qué puedo desarrollar para tu negocio</span>
+        <span data-l="en">What I can build for your business</span>
+      </h2>
+      <p class="section-intro" data-reveal>
+        <span data-l="es">Cada proyecto arranca por el problema del negocio, no por la tecnología.</span>
+        <span data-l="en">Every project starts from the business problem, not the technology.</span>
+      </p>
+      <div class="services-grid" data-reveal>
+        <div class="service-card">
+          <h3 class="service-title"><span data-l="es">Landing pages</span><span data-l="en">Landing pages</span></h3>
+          <p class="service-desc"><span data-l="es">Una página enfocada en una sola acción: que el visitante consulte, compre o deje sus datos. Estructura clara, carga rápida y llamados a la acción visibles.</span><span data-l="en">One page focused on a single action: get the visitor to enquire, buy or leave their details. Clear structure, fast loading, visible calls to action.</span></p>
+        </div>
+        <div class="service-card">
+          <h3 class="service-title"><span data-l="es">Sitios corporativos</span><span data-l="en">Corporate sites</span></h3>
+          <p class="service-desc"><span data-l="es">La presencia digital de la empresa: servicios, equipo y contacto, con una identidad visual que transmite seriedad frente a clientes y proveedores.</span><span data-l="en">The company's digital presence: services, team and contact, with a visual identity that reads as serious to clients and suppliers.</span></p>
+        </div>
+        <div class="service-card">
+          <h3 class="service-title"><span data-l="es">Catálogos digitales</span><span data-l="en">Digital catalogues</span></h3>
+          <p class="service-desc"><span data-l="es">Productos ordenados, buscables y actualizables sin depender de un desarrollador cada vez que cambia un precio o entra un artículo nuevo.</span><span data-l="en">Products organised, searchable and updatable without calling a developer every time a price changes or a new item arrives.</span></p>
+        </div>
+        <div class="service-card">
+          <h3 class="service-title"><span data-l="es">Aplicaciones web</span><span data-l="en">Web applications</span></h3>
+          <p class="service-desc"><span data-l="es">Herramientas a medida con interfaz propia, datos y usuarios: paneles internos, formularios complejos o procesos que hoy se resuelven a mano.</span><span data-l="en">Custom tools with their own interface, data and users: internal panels, complex forms, or processes handled manually today.</span></p>
+        </div>
+        <div class="service-card">
+          <h3 class="service-title"><span data-l="es">Rendimiento y responsive</span><span data-l="en">Performance and responsive</span></h3>
+          <p class="service-desc"><span data-l="es">Sitios que cargan rápido y se ven bien en cualquier pantalla. Imágenes optimizadas, buenas métricas y una experiencia mobile cuidada, no adaptada a último momento.</span><span data-l="en">Sites that load fast and look right on any screen. Optimised images, solid metrics and a mobile experience designed on purpose, not patched at the end.</span></p>
+        </div>
+        <div class="service-card">
+          <h3 class="service-title"><span data-l="es">Integración de IA</span><span data-l="en">AI integration</span></h3>
+          <p class="service-desc"><span data-l="es">Funciones asistidas por IA dentro del sitio y un proceso de desarrollo acelerado por estas herramientas, con revisión y criterio propio en cada decisión.</span><span data-l="en">AI-assisted features inside the site, and a development process sped up by those tools, with my own review and judgement on every decision.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proceso" class="section">
+    <div class="wrap">
+      <div class="section-kicker" data-reveal><span data-l="es">06 — Proceso</span><span data-l="en">06 — Process</span></div>
+      <h2 class="section-title" data-reveal>
+        <span data-l="es">Cómo trabajo</span>
+        <span data-l="en">How I work</span>
+      </h2>
+      <div class="process-grid" data-reveal>
+        <div class="process-step">
+          <div class="process-index">01</div>
+          <h3 class="process-title"><span data-l="es">Idea</span><span data-l="en">Idea</span></h3>
+          <p class="process-desc"><span data-l="es">Entiendo el negocio, a quién le habla y qué acción tiene que provocar el sitio. De ahí sale el alcance.</span><span data-l="en">I map the business, its audience and the action the site must trigger. Scope comes out of that.</span></p>
+        </div>
+        <div class="process-step">
+          <div class="process-index">02</div>
+          <h3 class="process-title"><span data-l="es">Diseño</span><span data-l="en">Design</span></h3>
+          <p class="process-desc"><span data-l="es">Defino estructura, jerarquía visual e identidad. Se aprueba el diseño antes de escribir código.</span><span data-l="en">I define structure, visual hierarchy and identity. The design is approved before any code.</span></p>
+        </div>
+        <div class="process-step">
+          <div class="process-index">03</div>
+          <h3 class="process-title"><span data-l="es">Desarrollo</span><span data-l="en">Development</span></h3>
+          <p class="process-desc"><span data-l="es">Construyo con componentes reutilizables, responsive desde el primer día y atención al rendimiento.</span><span data-l="en">I build with reusable components, responsive from day one, with performance in mind.</span></p>
+        </div>
+        <div class="process-step">
+          <div class="process-index">04</div>
+          <h3 class="process-title"><span data-l="es">Lanzamiento</span><span data-l="en">Launch</span></h3>
+          <p class="process-desc"><span data-l="es">Despliegue, SEO técnico, revisión de métricas y entrega, con soporte para los ajustes posteriores.</span><span data-l="en">Deployment, technical SEO, metrics review and handover, with support for later tweaks.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact-section">
+    <div class="wrap contact-wrap">
+      <h2 class="contact-title" data-reveal>
+        <span data-l="es">¿Tenés un proyecto en mente?<br><span class="accent">Hagámoslo realidad.</span></span>
+        <span data-l="en">Got a project in mind?<br><span class="accent">Let's build it.</span></span>
+      </h2>
+      <p class="contact-subtitle" data-reveal>
+        <span data-l="es">Contame qué necesitás y te respondo con una propuesta concreta: alcance, tiempos y próximos pasos.</span>
+        <span data-l="en">Tell me what you need and I'll come back with a concrete proposal: scope, timing and next steps.</span>
+      </p>
+      <form class="contact-form" action="https://formsubmit.co/saantiiago50@gmail.com" method="POST" data-reveal>
+        <input type="hidden" name="_subject" value="Nuevo mensaje desde el portfolio">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input class="honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <div class="contact-form-row">
+          <div class="field">
+            <label for="cf-nombre"><span data-l="es">Nombre</span><span data-l="en">Name</span></label>
+            <input class="input" id="cf-nombre" name="Nombre" type="text" required placeholder="Tu nombre">
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input class="input" id="cf-email" name="Email" type="email" required placeholder="tu@email.com">
+          </div>
+        </div>
+        <div class="field">
+          <label for="cf-empresa"><span data-l="es">Empresa o proyecto (opcional)</span><span data-l="en">Company or project (optional)</span></label>
+          <input class="input" id="cf-empresa" name="Empresa" type="text" placeholder="Colvending, mi emprendimiento, etc.">
+        </div>
+        <div class="field">
+          <label for="cf-mensaje"><span data-l="es">¿Qué necesitás?</span><span data-l="en">What do you need?</span></label>
+          <textarea class="input" id="cf-mensaje" name="Mensaje" required rows="4" placeholder="Contame qué querés desarrollar, para cuándo y cualquier referencia que tengas."></textarea>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="submit"><span data-l="es">Enviar mensaje</span><span data-l="en">Send message</span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="#top" class="footer-brand">
+          <img src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+          Santiago Pérez
+        </a>
+        <p class="footer-tagline">
+          <span data-l="es">Desarrollador web frontend. Landing pages, sitios corporativos y aplicaciones web para negocios que necesitan una presencia digital seria.</span>
+          <span data-l="en">Frontend web developer. Landing pages, corporate sites and web apps for businesses that need a serious digital presence.</span>
+        </p>
+        <p class="footer-location"><a href="https://maps.app.goo.gl/kLnHFHMzY17TXgLf6" target="_blank" rel="noopener noreferrer"><i class="ph ph-map-pin" aria-hidden="true"></i>Balcarce, Buenos Aires · Argentina</a></p>
+      </div>
+      <div>
+        <div class="footer-heading"><span data-l="es">Secciones</span><span data-l="en">Sections</span></div>
+        <div class="footer-links">
+          <a href="#proyectos"><span data-l="es">Proyectos</span><span data-l="en">Work</span></a>
+          <a href="#stack">Stack</a>
+          <a href="#formacion"><span data-l="es">Formación</span><span data-l="en">Education</span></a>
+          <a href="#sobre-mi"><span data-l="es">Sobre mí</span><span data-l="en">About</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading"><span data-l="es">Más</span><span data-l="en">More</span></div>
+        <div class="footer-links">
+          <a href="#servicios"><span data-l="es">Servicios</span><span data-l="en">Services</span></a>
+          <a href="#proceso"><span data-l="es">Proceso</span><span data-l="en">Process</span></a>
+          <a href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading"><span data-l="es">Contacto</span><span data-l="en">Contact</span></div>
+        <div class="footer-links">
+          <a href="mailto:saantiiago50@gmail.com"><i class="ph ph-google-logo" aria-hidden="true"></i>saantiiago50@gmail.com</a>
+          <a href="https://www.linkedin.com/in/santiago-perez--/" target="_blank" rel="noopener noreferrer"><i class="ph ph-linkedin-logo" aria-hidden="true"></i>LinkedIn ↗</a>
+          <a href="https://github.com/SantiagoP-1" target="_blank" rel="noopener noreferrer"><i class="ph ph-github-logo" aria-hidden="true"></i>GitHub ↗</a>
+          <img class="logo-mark" src="assets/img/logo-mark.png" alt="" aria-hidden="true">
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="footer-rule"></div>
+      <div class="footer-bottom">
+        <span>© 2026 Santiago Pérez — <span data-l="es">Desarrollador Web Frontend</span><span data-l="en">Frontend Web Developer</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
