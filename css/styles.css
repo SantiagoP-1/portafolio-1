@@ -3,7 +3,7 @@
    Design tokens + components. Dark theme, single accent color (blurple).
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:ital,wght@0,500;0,600;1,500&display=swap');
 
 :root {
   --color-bg: #161826;
@@ -16,6 +16,7 @@
 
   --font-heading: "Inter", system-ui, sans-serif;
   --font-body: "Inter", system-ui, sans-serif;
+  --font-display: "Fraunces", Georgia, serif;
 
   --radius-md: 8px;
   --radius-lg: 14px;
@@ -297,13 +298,15 @@ textarea.input { min-height: 90px; resize: vertical; }
   .hero-grid { grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr); }
 }
 .hero-title {
+  font-family: var(--font-display);
+  font-weight: 500;
   font-size: clamp(40px, 6.6vw, 78px);
-  line-height: 1.03;
-  letter-spacing: -0.035em;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
   max-width: 16ch;
   text-wrap: balance;
 }
-.hero-title .accent { color: var(--color-accent-300); }
+.hero-title .accent { color: var(--color-accent-300); font-style: italic; }
 .hero-subtitle {
   margin: 26px 0 0;
   max-width: 56ch;
